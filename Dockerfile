@@ -11,7 +11,7 @@ WORKDIR /app
 COPY requirements.txt . 
 
 # 4. Install the packages listed in requirements.txt (add --no-cache-dir)
-RUN pip install --no-cache-dir requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
 
 # 5. Copy the pipeline code into the image
 COPY pipeline.py . 
